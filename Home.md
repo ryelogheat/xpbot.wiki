@@ -4,6 +4,8 @@
 
 ### [config.env breakdown](https://github.com/ryelogheat/xpbot/wiki/config.env)
 
+### [/site_templates/*.json guide](https://github.com/ryelogheat/xpbot/wiki/Tracker-Templates)
+
 ## Supported Sites:
   * `BHD` `BLU` `ACM` `R4E`
 
