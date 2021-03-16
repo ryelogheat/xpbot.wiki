@@ -8,9 +8,18 @@
 
 <br></br>
 
-* ```-p``` | *Path* | Optional
+* ```-p``` | *Path* | Required
   * Use this to specify which file or folder you want to upload
    * e.g. ```python3 auto_upload.py -t ABC -p /home/user/Videos/file.mkv```
+
+<br></br>
+
+* ```-batch``` | *batch_mode* | Optional
+  * This is related to `-p` in the way that this will systematically upload all the files in a folder that you specify via `-p`
+  * The requirements for this to work are:
+    * 1\. You need to select a folder with `-p` (Not an individual file)
+    * 2\. Need to have more then 1 file/folder in the directory you specified using `-p`
+  * e.g. ```python3 auto_upload.py -t ABC -p /home/user/Videos/partial_airing_tv_show/ -batch```
 
 <br></br>
 
