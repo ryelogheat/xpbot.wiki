@@ -5,6 +5,12 @@
 
     * **TMDB API Key is required**, TMDB is integral to this script. [Get API Key](https://www.themoviedb.org/documentation/api)
 
+    * **Discord Webhooks**
+      * To get Discord notifications about your uploads you need to create a Server & generate a Webhook URL for one of the channels  
+      * See the image below for an example of the notifications you would receive
+        * ![discord_notification](https://user-images.githubusercontent.com/80369373/111088206-68cfb580-84fc-11eb-853a-66b968f90a75.png)
+
+
 <br />
 <br />
 
@@ -104,12 +110,14 @@
    <br /> 
    
 7. **Auto Mode (silent mode)**
-   * Set this to `true` to run without any human interaction
-     * This will parse the filename & auto select the *right* TMDB ID
-     * If minor issues are found (e.g. the filename year is off by 1) it will deal with it and upload anyways 
-     * Note that you are responsible for following **all** tracker rules and should manually double check all automatic uploads 
-   <br /> 
-   * Set this to `false` to have a more interactive & hands on experience **(recommended)**
+    * Set this to `true` to run without any human interaction
+      * This will parse the filename & auto select the *right* TMDB ID
+      * If minor issues are found (e.g. the filename year is off by 1) it will deal with it and upload anyways 
+      * Note that you are responsible for following **all** tracker rules and should manually double check all automatic uploads 
+
+    <br /> 
+
+    * Set this to `false` to have a more interactive & hands on experience **(recommended)**
       * If issues are found (e.g. source can't be auto-detected) you'll be prompted for user input that we can use
       * You'll be shown status updates continually & will have a chance to review/approve the final upload data
       * You'll be shown the exact POST data/file payload before its uploaded for your review/approval 
@@ -129,8 +137,9 @@
 
 
 9. **Live / Draft**
-   * This only applies to **BHD** since they are the only supported site that has a **Drafts** page
-   * It's recommended to set this to ```False``` for your first few uploads, so you can verify everything is to your liking
+    * This only applies to **BHD** since they are the only supported site that has a **Drafts** page
+    * It's recommended to set this to ```False``` for your first few uploads, so you can verify everything is to your liking
+    * Setting this to `True` will result in **BHD** uploads being posted *live* for everyone to see 
 
    <br />
    <br />
