@@ -37,3 +37,10 @@
 * ```-e``` | *Edition* | Optional
    * This is typically auto extracted from the filename but in the rare case when the encoder doesn't include that info in the filename
    * e.g. ```python3 auto_upload.py -t ABC -e Criterion Collection -anon```
+
+<br></br> 
+
+* ```-disc``` | *Bluray Disc* | Optional
+   * **Required for Raw Blurays!**
+   * If you're uploading a Raw Bluray disc, you need to pass this arg so we know to use bdinfo instead of mediainfo and do a few other "full disc" tasks later
+   * e.g. ```python3 auto_upload.py -t ABC -p /home/user/Videos/bluray_folder/ -disc```
