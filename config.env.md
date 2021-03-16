@@ -131,3 +131,15 @@
 9. **Live / Draft**
    * This only applies to **BHD** since they are the only supported site that has a **Drafts** page
    * It's recommended to set this to ```False``` for your first few uploads, so you can verify everything is to your liking
+
+   <br />
+   <br />
+
+10. **BDInfo script**
+    * If you plan on uploading a "Raw Bluray Disc" you need to fill out this option
+    * You need to supply it with the path of the **BDInfoCLI-ng** docker wrapper script
+    * Process:
+      * Download & install Docker
+      * Clone this project [BDInfoCLI-ng](https://github.com/zoffline/BDInfoCLI-ng) & `cd` into it
+      * In the folder `/BDInfoCLI-ng-UHD_Support_CLI/scripts/` you'll find a file called `bdinfo`
+      * Copy the entire path to that `bdinfo` file into `config.env`
