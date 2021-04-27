@@ -1,4 +1,6 @@
-# XpBot Wiki
+## XpBot Wiki
+
+### [Video usage examples](https://github.com/ryelogheat/xpbot/wiki/Video-examples)
 
 ### [Available args & user input](https://github.com/ryelogheat/xpbot/wiki/Args-and-User-Input)
 
@@ -13,7 +15,7 @@
 ## Usage Examples
 
 1. Upload to BHD drafts with manually selected TMDB ID
-     * See [Video example](https://belko.pw/upload_draft_bhd.webm)
+     * See [video example](https://asciinema.org/a/410179)
 2. Upload to **Beyond-HD** & **Blutopia** with movie file in **/home/user/Videos/movie.title.year.bluray.1080p.etc.mkv**
     * ```python3 auto_upload.py -t BHD BLU -path /home/user/Videos/movie.title.year.bluray.1080p.etc.mkv```
 3. Upload movie **anonymously** to **AsianCinema** with manually specified **TMDB** & **IMDB** IDs
