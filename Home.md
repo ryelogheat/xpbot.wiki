@@ -8,6 +8,8 @@
 
 ### [/site_templates/*.json guide](https://github.com/ryelogheat/xpbot/wiki/Tracker-Templates)
 
+### [Automatic re-uploading (autodl)](https://github.com/ryelogheat/xpbot/wiki/autodl-irssi-automatic-re-uploading)
+
 ## Supported Sites:
   * `BHD` `BLU` `ACM` `R4E`
 
