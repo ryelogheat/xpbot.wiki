@@ -4,7 +4,7 @@
 
 * ```-t``` | *Trackers* | Required
    * This is how you specify which site you upload to
-   * e.g. ```python3 auto_upload.py -t BHD BLU```  
+   * e.g. ```python3 auto_upload.py -t BHD BLU```
 
 <br></br>
 
@@ -28,28 +28,47 @@
    * It's recommended to use this arg if ```auto_mode=true``` but that's not a requirement
    * e.g. ```python3 auto_upload.py -t ABC -tmdb 278```
 
-<br></br> 
+<br></br>
 
 * ```-imdb``` | [*IMDB*](https://www.imdb.com/) | Optional
    * You can use the **IMDB ID** to get the **TMDB ID** through the **TMDB API** ```/find/{external_id}``` endpoint
    * Do not forget to include the **tt** that proceeds the numerical part
    * e.g. ```python3 auto_upload.py -t ABC -imdb tt0111161```
 
-<br></br> 
+<br></br>
 
 * ```-anon``` | *Anonymous* | Optional   
    * No input needed after the arg, just pass in ```-anon``` and the upload will be uploaded anonymously
    * ```python3 auto_upload.py -t ABC -anon```
 
-<br></br> 
+<br></br>
+
+* ```-title``` | *Title* | Optional
+   * This is used to manually set to the torrent title & not auto-generate it
+   * You must enclose the title you want in double quotes
+   * e.g. ```python3 auto_upload.py -t ABC -title "movie.2010.1080p.encode" -anon```
+
+<br></br>
+
+* ```-type``` | *Content Type* | Optional
+   * You can manually specify the content type if the script (guessit) is unable to correctly detect it
+   * possible content types are `movie` & `tv`
+   * e.g. ```python3 auto_upload.py -t ABC -type movie```
+
+<br></br>
 
 * ```-e``` | *Edition* | Optional
    * This is typically auto extracted from the filename but in the rare case when the encoder doesn't include that info in the filename
    * e.g. ```python3 auto_upload.py -t ABC -e Criterion Collection -anon```
 
-<br></br> 
+<br></br>
 
 * ```-disc``` | *Bluray Disc* | Optional
    * **Required for Raw Blurays!**
    * If you're uploading a Raw Bluray disc, you need to pass this arg so we know to use bdinfo instead of mediainfo and do a few other "full disc" tasks later
    * e.g. ```python3 auto_upload.py -t ABC -p /home/user/Videos/bluray_folder/ -disc```
+
+<br></br>
+
+* ```-reupload``` | *Re-Upload* | (for use with autodl)
+   * This is used with the [automatic re-uploading](https://github.com/ryelogheat/xpbot/wiki/autodl-irssi-automatic-re-uploading) option. Don't pass unless you know what you're doing.
