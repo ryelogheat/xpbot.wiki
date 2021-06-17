@@ -1,7 +1,6 @@
 # Args / user input
 **Do not include *commas* or *double quotes* with your args**
 
-
 * ```-t``` | *Trackers* | Required
    * This is how you specify which site you upload to
    * e.g. ```python3 auto_upload.py -t BHD BLU```
@@ -72,3 +71,11 @@
 
 * ```-reupload``` | *Re-Upload* | (for use with autodl)
    * This is used with the [automatic re-uploading](https://github.com/ryelogheat/xpbot/wiki/autodl-irssi-automatic-re-uploading) option. Don't pass unless you know what you're doing.
+
+<br></br>
+
+* **Internal** (multiple args) | Optional
+  * If you are an internal member on whatever site, you have some extra options when uploading
+  * This will only work if your account is already in a *Internal* site class
+  * Possible args: `-internal` `-freeleech` `-featured` `-doubleup` `-sticky`
+   * e.g. ```python3 auto_upload.py -t ABC -p /home/user/Videos/file.mkv -internal -doubleup```
