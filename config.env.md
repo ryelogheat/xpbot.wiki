@@ -153,3 +153,15 @@
       * Clone this project [BDInfoCLI-ng](https://github.com/zoffline/BDInfoCLI-ng) & `cd` into it
       * In the folder `/BDInfoCLI-ng-UHD_Support_CLI/scripts/` you'll find a file called `bdinfo`
       * Copy the entire path to that `bdinfo` file into `config.env`
+
+   <br />
+   <br />
+
+11. **Auto re-upload**
+    * these keys are not required & are used if you are auto re-uploading torrents & are using docker containers
+      ```
+      translation_needed=
+      host_path=
+      remote_path=
+      ```
+    * See this page for more info [xpbot/wiki/autodl-irssi-automatic-re-uploading](https://github.com/ryelogheat/xpbot/wiki/autodl-irssi-automatic-re-uploading)
