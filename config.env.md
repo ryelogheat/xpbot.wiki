@@ -20,16 +20,17 @@
       | Image Host    |    API Info   |
       | ------------- | ------------- |
       | [imgbb](https://api.imgbb.com/)  | API Key required  |
-      | [imgyukle](https://imgyukle.com/page/resim-yukleme-api)  | API Key required  |
+      | [ptpimg](https://ptpimg.me/) | Required (see [ptpimg_uploader](https://github.com/theirix/ptpimg-uploader))  |
       | [freeimage](https://freeimage.host/page/api)  | API Key required  |
       | [imgbox](https://imgbox.com/)  | [No API Key needed](https://github.com/plotski/pyimgbox)  |
-
+    * If you intend to use **ptpimg** you must install the package [ptpimg-uploader](https://pypi.org/project/ptpimg-uploader/) using `pip install ptpimg_uploader`
+      * **ptpimg_uploader** isn't included in `requirements.txt` by default. You'll need to manually **pip install** it if you want to use it.    
     * Set the order that we follow for image uploads (if a host fails or is unreachable we can fallback to the next host specified)
     * For example your order might look something like this (imgbox disabled in this example)
       ```
       img_host_1=freeimage
       img_host_2=imgbb
-      img_host_3=imgyukle
+      img_host_3=ptpimg
       img_host_4=
       ```
 <br />
