@@ -3,6 +3,10 @@
 * Certain options are **flags** that don't require any other input
   * `-anon` `-batch` `-disc` are all flags that don't require any other input
   * e.g. `python3 auto_upload.py -t ABC -anon` to upload anonymously
+* Skip IMDB/TMDB ID search
+  * If your upload does not have an IMDB/TMDB ID (e.g. Motorsport race) you can set them both to **0** with the following args
+  * `-tmdb 0 -imdb 0`
+  * This will prevent the script from trying to match a TMDB/IMDB ID & it will upload without any external metadata
 ***
 ### Required:
 * `-t` / `--trackers`
