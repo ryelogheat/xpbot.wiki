@@ -61,6 +61,15 @@
 * `-anon` **(flag)**
   * This is used to upload **anonymously**
   * `python3 auto_upload.py -t ABC -anon`
+
+
+* `-justfile` **(flag)**
+  * What it does:
+    * It will use the filename for the torrent title (replaces periods with spaces)
+    * Set the TMDB & IMDB IDs to **0** & won't attempt to find external metadata
+  * The intended purpose of this arg is for uploads that don't have a TMDB/IMDB entry such as sporting events or music videos
+  * **filename**: `Some.Movie.1080p.WEBDL.x264-GROUP.mkv` --> **Torrent Title**: `Some Movie 1080p WEBDL x264-GROUP`
+  * `python3 auto_upload.py -t ABC -justfile`
   
 
 * `-batch` **(flag)**
