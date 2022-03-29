@@ -54,6 +54,12 @@
   * Use this arg to **manually** provide the path to a relevant `.nfo` file if it's not included in the folder you're uploading
   * **Note**, *Don't ever **modify / add / remove** the actual file/folder of whatever you're re-uploading*
   * `python3 auto_upload.py -t ABC -nfo "/home/user/Downloads/file.nfo"`
+
+* `-note`
+  * Specify a note to show in the torrents description (The actual note text **must** be enclosed in **double quotes**)
+  * Use `\n` in your note to add newlines in the final note that will visible in your torrents description
+  * You must have `{{ desc_note }}` somewhere in your `description_template.jinja2` file for it to render
+  * `python3 auto_upload.py -t ABC -note "Testing\n\nA Note with\nLine Breaks"`
   
 ***
 
