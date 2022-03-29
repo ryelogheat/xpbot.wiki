@@ -10,8 +10,7 @@
 
 ### [Automatic re-uploading (autodl)](https://github.com/ryelogheat/xpbot/wiki/autodl-irssi-automatic-re-uploading)
 
-## Supported Sites:
-  * `BHD` `BLU` `ACM` `R4E`
+### [Customizing Torrent Description](https://github.com/ryelogheat/xpbot/wiki/Customizing-Torrent-Description)
 
 
 ## Usage Examples
